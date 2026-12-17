@@ -116,6 +116,8 @@ build.ps1                    # PowerShell-скрипт публикации ре
 
 ### 💬 Обратная связь & Сообщество
 
+Примечание: приложение не подписано (потому что это очень дорого), поэтому анти-вирус может жаловаться.
+
 - 📢 Telegram-канал разработчика: [@weekgamesdev](https://t.me/weekgamesdev)
 - 🐛 Баг-репорты и предложения: [GitHub Issues](https://github.com/Pickramag/WeeklyScreenPen/issues)
 
